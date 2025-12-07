@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Textile Manufacturing</title>
+<style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #222; }
+    header { padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+    .hero { height: 70vh; background: url('https://images.unsplash.com/photo-1581579185169-1cdb63cbd1c5') center/cover no-repeat; 
+            display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-shadow: 0 0 5px #000; }
+    .section { padding: 80px 40px; max-width: 1100px; margin: auto; }
+    h2 { margin-bottom: 20px; font-size: 28px; }
+    .capabilities, .brands { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+    .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .product-card { border: 1px solid #ddd; padding: 10px; border-radius: 6px; text-align: center; }
+    .product-card img { width: 100%; border-radius: 6px; }
+    footer { background: #111; color: white; text-align: center; padding: 40px; }
+    @media(max-width: 768px){
+        .capabilities, .brands, .products { grid-template-columns: 1fr; }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <strong>TEXTILE CO.</strong>
+    <div>TR | EN</div>
+</header>
+
+<div class="hero">
+    <h1>Premium Textile Manufacturing</h1>
+    <p>High Quality • Fast Lead Time • Global Export</p>
+</div>
+
+<div class="section" id="about">
+    <h2>About Us</h2>
+    <p>We manufacture high-quality textile products exclusively for international brands. 
+    With modern machinery, certified production, and experienced staff, we deliver consistent and premium results.</p>
+</div>
+
+<div class="section" id="capabilities">
+    <h2>Capabilities</h2>
+    <div class="capabilities">
+        <div>High Quality</div>
+        <div>Fast Production</div>
+        <div>International Standards</div>
+        <div>Sustainability</div>
+    </div>
+</div>
+
+<div class="section" id="brands">
+    <h2>Worked With</h2>
+    <div class="brands">
+        <div><img src="https://via.placeholder.com/150" /></div>
+        <div><img src="https://via.placeholder.com/150" /></div>
+        <div><img src="https://via.placeholder.com/150" /></div>
+        <div><img src="https://via.placeholder.com/150" /></div>
+    </div>
+</div>
+
+<div class="section" id="products">
+    <h2>Products</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300" alt="">
+            <h3>T-Shirt</h3>
+            <button>Details</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300" alt="">
+            <h3>Hoodie</h3>
+            <button>Details</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300" alt="">
+            <h3>Socks</h3>
+            <button>Details</button>
+        </div>
+    </div>
+</div>
+
+<footer id="contact">
+    <h2>Contact</h2>
+    Email: info@yourcompany.com <br>
+    Phone: +90 555 555 55 55
+</footer>
+
+</body>
+</html>
